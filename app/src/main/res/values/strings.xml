@@ -1,0 +1,35 @@
+<resources>
+    <string name="app_name">Hawa</string>
+    <string name="widget_desc">Air quality and weather in Egypt</string>
+    <string name="loading">Loading air quality</string>
+    <string name="refresh">Refresh</string>
+    <string-array name="levels"><item>Good</item><item>Moderate</item><item>Sensitive groups</item><item>Unhealthy</item><item>Very unhealthy</item><item>Hazardous</item></string-array>
+    <string-array name="advice"><item>Great time to be outside</item><item>Fine for most people</item><item>Asthma, kids, elderly: take care</item><item>Wear a mask, close windows</item><item>Stay in, run a purifier</item><item>Avoid going outside</item></string-array>
+    <string-array name="cities"><item>Cairo</item><item>Giza</item><item>Alexandria</item><item>New Cairo</item><item>6th of October</item><item>Mansoura</item><item>Tanta</item><item>Zagazig</item><item>Port Said</item><item>Ismailia</item><item>Suez</item><item>Damietta</item><item>Fayoum</item><item>Minya</item><item>Asyut</item><item>Sohag</item><item>Luxor</item><item>Aswan</item><item>Hurghada</item><item>Sharm El Sheikh</item><item>Marsa Matruh</item></string-array>
+    <string name="us_aqi">US AQI</string>
+    <string name="feels">Feels %s</string>
+    <string name="hilo">%1$s / %2$s</string>
+    <string name="humidity">Humidity %s</string>
+    <string name="source_iqair">IQAir</string>
+    <string name="source_est">Estimate</string>
+    <string name="next24">Next 24 hours</string>
+    <string name="cleanest">Cleanest around %s</string>
+    <string name="loading_short">Loading…</string>
+    <string name="tap_to_load">Tap refresh to load</string>
+    <string name="city">City</string>
+    <string name="add_widget">Add to Home screen</string>
+    <string name="add_manual">Touch and hold your Home screen, tap Widgets, then pick Hawa.</string>
+    <string name="key_title">Connect IQAir</string>
+    <string name="key_body">The air quality number is an Open-Meteo estimate until you add your free IQAir key. Sign in on IQAir, create a Community key, and paste it here.</string>
+    <string name="key_connected">Your key is saved on this phone only.</string>
+    <string name="key_hint">IQAir API key</string>
+    <string name="key_get">Get a free key</string>
+    <string name="key_save">Save key</string>
+    <string name="st_ok">IQAir station: %1$s. Measured %2$s.</string>
+    <string name="st_checking">Checking…</string>
+    <string name="st_bad_key">IQAir did not accept this key. Check it and save again.</string>
+    <string name="st_limit">IQAir\'s call limit was reached. It will retry within the hour.</string>
+    <string name="st_far">IQAir has no station near %s, so this shows an Open-Meteo estimate.</string>
+    <string name="st_net">Couldn\'t reach IQAir. Check your connection and refresh.</string>
+    <string name="credits">Air quality: IQAir AirVisual. Weather, forecast and estimates: Open-Meteo.com (CC BY 4.0).</string>
+</resources>

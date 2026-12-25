@@ -1,0 +1,35 @@
+<resources>
+    <string name="app_name">هوا</string>
+    <string name="widget_desc">جودة الهواء والطقس في مصر</string>
+    <string name="loading">جارٍ تحميل جودة الهواء</string>
+    <string name="refresh">تحديث</string>
+    <string-array name="levels"><item>جيد</item><item>متوسط</item><item>ضار للحساسين</item><item>غير صحي</item><item>غير صحي جدًا</item><item>خطير</item></string-array>
+    <string-array name="advice"><item>وقت ممتاز للخروج</item><item>مناسب لمعظم الناس</item><item>مرضى الربو والأطفال: انتبهوا</item><item>البس كمامة واقفل الشبابيك</item><item>خليك في البيت وشغّل المنقّي</item><item>تجنّب الخروج</item></string-array>
+    <string-array name="cities"><item>القاهرة</item><item>الجيزة</item><item>الإسكندرية</item><item>القاهرة الجديدة</item><item>٦ أكتوبر</item><item>المنصورة</item><item>طنطا</item><item>الزقازيق</item><item>بورسعيد</item><item>الإسماعيلية</item><item>السويس</item><item>دمياط</item><item>الفيوم</item><item>المنيا</item><item>أسيوط</item><item>سوهاج</item><item>الأقصر</item><item>أسوان</item><item>الغردقة</item><item>شرم الشيخ</item><item>مرسى مطروح</item></string-array>
+    <string name="us_aqi">مؤشر الهواء</string>
+    <string name="feels">المحسوسة %s</string>
+    <string name="hilo">%1$s / %2$s</string>
+    <string name="humidity">الرطوبة %s</string>
+    <string name="source_iqair">IQAir</string>
+    <string name="source_est">تقدير</string>
+    <string name="next24">الـ٢٤ ساعة الجاية</string>
+    <string name="cleanest">الأنقى حوالي %s</string>
+    <string name="loading_short">جارٍ التحميل…</string>
+    <string name="tap_to_load">اضغط تحديث للتحميل</string>
+    <string name="city">المدينة</string>
+    <string name="add_widget">أضف للشاشة الرئيسية</string>
+    <string name="add_manual">اضغط مطولًا على الشاشة الرئيسية، ثم «الأدوات»، واختر «هوا».</string>
+    <string name="key_title">اربط IQAir</string>
+    <string name="key_body">رقم جودة الهواء تقدير من Open-Meteo لحد ما تضيف مفتاح IQAir المجاني. سجّل دخولك على IQAir وأنشئ مفتاح Community والصقه هنا.</string>
+    <string name="key_connected">المفتاح محفوظ على موبايلك فقط.</string>
+    <string name="key_hint">مفتاح IQAir</string>
+    <string name="key_get">احصل على مفتاح مجاني</string>
+    <string name="key_save">احفظ المفتاح</string>
+    <string name="st_ok">محطة IQAir: ‏%1$s. وقت القياس %2$s.</string>
+    <string name="st_checking">جارٍ التحقق…</string>
+    <string name="st_bad_key">IQAir لم يقبل المفتاح. راجعه واحفظه مرة أخرى.</string>
+    <string name="st_limit">وصلت لحد طلبات IQAir. ستُعاد المحاولة خلال ساعة.</string>
+    <string name="st_far">لا توجد محطة IQAir قريبة من %s، لذلك يظهر تقدير Open-Meteo.</string>
+    <string name="st_net">تعذّر الوصول إلى IQAir. راجع الاتصال ثم حدّث.</string>
+    <string name="credits">جودة الهواء: IQAir AirVisual. الطقس والتوقعات والتقديرات: Open-Meteo.com (CC BY 4.0).</string>
+</resources>
